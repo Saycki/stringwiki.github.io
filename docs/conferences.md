@@ -15,7 +15,7 @@ Hamburg (Germany), 6-10 September 2027
 Eurostrings 2027  
 Birmingham (UK), August 31 - September 3, 2027
 
-Nordita Program Quantum Gravity in Closed Universes   
+[Nordita Program Quantum Gravity in Closed Universes](https://indico.fysik.su.se/event/9719/)   
 Nordita, Stockholm (Sweden), 23 August - 3 September, 2027
 
 Bridging the Gap between Black Holes, Holography and the Swampland  
